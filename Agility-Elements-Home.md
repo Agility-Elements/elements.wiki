@@ -8,6 +8,6 @@ Welcome to the elements wiki!
 |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |
+| Val  | Cus  |   |   |   |   |   |   |   |   |
 
 abc
